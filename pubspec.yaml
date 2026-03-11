@@ -1,4 +1,4 @@
-name: dart_nostr
+name: nostr_nips
 description: A comprehensive Dart library implementing all Nostr protocol NIPs (Nostr Implementation Possibilities).
 version: 0.2.0
 repository: https://github.com/meylis1998/dart_nostr

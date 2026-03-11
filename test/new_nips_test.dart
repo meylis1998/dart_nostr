@@ -1,6 +1,6 @@
 import 'dart:typed_data';
 
-import 'package:dart_nostr/dart_nostr.dart';
+import 'package:nostr_nips/nostr_nips.dart';
 import 'package:test/test.dart';
 
 void main() {

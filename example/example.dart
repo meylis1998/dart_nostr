@@ -1,4 +1,4 @@
-import 'package:dart_nostr/dart_nostr.dart';
+import 'package:nostr_nips/nostr_nips.dart';
 
 void main() async {
   // ============================================================

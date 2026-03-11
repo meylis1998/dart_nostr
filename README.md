@@ -1,4 +1,4 @@
-# dart_nostr
+# nostr_nips
 
 A comprehensive Dart library implementing the [Nostr](https://nostr.com) protocol with support for **75+ NIPs** (Nostr Implementation Possibilities).
 
@@ -20,13 +20,13 @@ Add to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  dart_nostr: ^0.2.0
+  nostr_nips: ^0.2.0
 ```
 
 Or with the Dart CLI:
 
 ```bash
-dart pub add dart_nostr
+dart pub add nostr_nips
 ```
 
 **Requires Dart SDK `>=3.11.0 <4.0.0`**
@@ -34,7 +34,7 @@ dart pub add dart_nostr
 ## Quick Start
 
 ```dart
-import 'package:dart_nostr/dart_nostr.dart';
+import 'package:nostr_nips/nostr_nips.dart';
 
 void main() async {
   // Generate a key pair
@@ -464,7 +464,7 @@ final relayList = Nip65.createRelayList(
 final channel = Nip28.createChannel(
   privateKey: privateKey,
   name: 'Dart Nostr Dev',
-  about: 'Discussion about dart_nostr',
+  about: 'Discussion about nostr_nips',
 );
 
 // Relay-based groups (NIP-29)
@@ -566,7 +566,7 @@ final chunks = NipBE.chunkMessage(eventJson, mtu: 512);
 
 ```
 lib/
-  dart_nostr.dart              # Barrel export (single import)
+  nostr_nips.dart              # Barrel export (single import)
   src/
     core/
       event.dart               # Event model, signing, verification

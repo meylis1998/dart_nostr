@@ -3,7 +3,7 @@
 /// ## Quick Start
 ///
 /// ```dart
-/// import 'package:dart_nostr/dart_nostr.dart';
+/// import 'package:nostr_nips/nostr_nips.dart';
 ///
 /// void main() async {
 ///   // Generate a key pair
@@ -39,7 +39,7 @@
 ///   relay.subscribe([Filter(kinds: [1], limit: 10)]);
 /// }
 /// ```
-library dart_nostr;
+library nostr_nips;
 
 // ============================================================
 // Core Protocol (NIP-01)
